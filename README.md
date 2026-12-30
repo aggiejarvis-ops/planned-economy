@@ -2,7 +2,7 @@
 
 A small Soviet city builder that runs in the browser, on phones and computers.
 
-**Play:** https://aggiejarvis-ops.github.io/planned-economy/
+**Play:** https://plannedeconomy.io/
 
 To play live with friends: Multiplayer, Play live with friends, Create a room, then send them the link. Up to four players, each in their own town, on one shared clock.
 

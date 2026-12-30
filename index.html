@@ -625,7 +625,7 @@ $('zm').onclick=()=>{sel=null;card();wideView()?seeTown(mySeat()):seeAll()};
 /* ================= live play =================
    Everyone runs their own town. One player's browser also runs the room: it keeps the clock, passes messages on and plays the computer towns.
    If that player drops out, the next one takes the room over. Nothing here goes through a server of ours: browsers talk to each other. */
-const WEB='https://aggiejarvis-ops.github.io/planned-economy/',KEY3='pe-live-1',GV=3,canLive=()=>typeof window.Peer==='function';
+const WEB='https://plannedeconomy.io/',KEY3='pe-live-1',GV=3,canLive=()=>typeof window.Peer==='function';
 let NET=null;const isLive=()=>!!(NET&&NET.play&&G&&G.mp&&G.mp.k==='live'),hum=()=>G.mp.R.filter(N=>N.k==='hu'),bySlot=s=>G.mp.R.find(N=>N.sl===s);
 const num=(v,a,b,d=0)=>{v=+v;return Number.isFinite(v)?Math.max(a,Math.min(b,v)):d},good1=g=>typeof g==='string'&&Object.prototype.hasOwnProperty.call(GD,g),room1=c=>String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,4);
 const pid=(c,e)=>`planned-economy-${c}-${e}`.toLowerCase(),pcfg=()=>window.PEERCFG||{debug:0};
